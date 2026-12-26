@@ -1,0 +1,2 @@
+# The original that run.py compares with
+chess==2.1.0
